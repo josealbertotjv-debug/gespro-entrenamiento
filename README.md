@@ -1,6 +1,6 @@
-# Academia GesPro Administrativo
+# Academia ACEXPRO
 
-Portal oficial de entrenamiento de **GesPro Administrativo** con acceso inmediato:
+Portal oficial de entrenamiento de **ACEXPRO** con acceso inmediato:
 
 - **Portal web en línea:** https://academia.gespro.ai/
 - **40 videos HD** organizados por secciones y pestañas (incluye serie CRM paso a paso de 14 pestañas con voz natural Chatterbox)

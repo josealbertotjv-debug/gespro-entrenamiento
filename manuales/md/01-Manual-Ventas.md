@@ -1,5 +1,5 @@
 # Manual del Usuario · Módulo 1: Ventas
-**GesPro Administrativo v5.7.0 · Guía Práctica del Estudiante**
+**ACEXPRO v5.7.0 · Guía Práctica del Estudiante**
 
 > **Tu misión en este módulo:** Dominar el recorrido completo de una venta —desde el primer contacto con un prospecto hasta el pedido en firme, el Punto de Venta en mostrador y la Tienda en línea— sin perder oportunidades ni prometer mercancía que no existe.  
 > **🎬 Videos de repaso de este módulo (disponibles también en versión `-WhatsApp.mp4`):** `01-Vendedor` (`3:40`) · `02-Cotizaciones` (`1:46`) · `03-Punto-de-venta` (`2:05`) · `04-Tienda-en-linea` (`1:57`) · `Guia-del-vendedor` (`5:29`, móvil).
@@ -8,7 +8,7 @@
 
 ## 1. Mapa del Módulo de Ventas
 
-En GesPro, todas las puertas por donde entra una venta viven en el grupo **Ciclo comercial** del menú lateral (y el portal móvil en `/vendedores`):
+En ACEXPRO, todas las puertas por donde entra una venta viven en el grupo **Ciclo comercial** del menú lateral (y el portal móvil en `/vendedores`):
 
 | Sección del menú | Para qué la usarás todos los días |
 |---|---|
@@ -18,7 +18,7 @@ En GesPro, todas las puertas por donde entra una venta viven en el grupo **Ciclo
 | **Tienda en línea** | Catálogo web público conectado a tu inventario real, cupones y pagos en línea (Stripe, PayPal, Binance Pay, Pago Móvil C2P Mercantil). |
 | **Portal de vendedores (`/vendedores`)** | Pantalla móvil para vendedores de calle: asistente *«Mi día»*, levantar pedidos, cargar comprobantes de pago y dictar cierres de visita por voz. |
 
-> **💡 Regla de oro de GesPro:** Un **Prospecto** no es cliente hasta que compra; una **Cotización** no aparta mercancía ni se factura directa; un **Pedido** aparta mercancía por **24 horas hábiles** pero todavía no toca la contabilidad. Nada entra en los libros hasta que Administración aprueba la factura.
+> **💡 Regla de oro de ACEXPRO:** Un **Prospecto** no es cliente hasta que compra; una **Cotización** no aparta mercancía ni se factura directa; un **Pedido** aparta mercancía por **24 horas hábiles** pero todavía no toca la contabilidad. Nada entra en los libros hasta que Administración aprueba la factura.
 
 ---
 
@@ -26,7 +26,7 @@ En GesPro, todas las puertas por donde entra una venta viven en el grupo **Ciclo
 
 ### 2.1 De Prospecto a Cliente (Paso a paso)
 1. Entra a **Vendedor (CRM) → Prospectos** y pulsa **«+ Prospecto»**.
-2. Escribe nombre, empresa, teléfono o correo y cómo llegó (*origen*). Si el teléfono, correo o RIF ya existen, GesPro te avisa para no duplicar.
+2. Escribe nombre, empresa, teléfono o correo y cómo llegó (*origen*). Si el teléfono, correo o RIF ya existen, ACEXPRO te avisa para no duplicar.
 3. Observa la **Puntuación de prospectos (0 a 100)**:
    - 🔥 **70 o más (Caliente):** llamar hoy primero.
    - 🌤️ **40 a 69 (Tibio):** seguimiento programado.
@@ -47,11 +47,11 @@ En GesPro, todas las puertas por donde entra una venta viven en el grupo **Ciclo
 ### Cómo emitir una cotización sin sorpresas
 1. Entra a **Cotizaciones** (o **Vendedor (CRM) → Cotizaciones**) y pulsa **«+ Nueva cotización»** (o pulsa **«Cotizar»** directo desde una Oportunidad del CRM).
 2. Selecciona el cliente, la **fecha de validez** (30 días por defecto; sale impresa en grande en el PDF para evitar discusiones de precios viejos) y agrega los artículos del catálogo.
-   - **Protección automática:** GesPro **no deja cotizar** artículos que no tienen existencia en ningún almacén.
+   - **Protección automática:** ACEXPRO **no deja cotizar** artículos que no tienen existencia en ningún almacén.
 3. Guarda y pulsa **«Descargar PDF»** para enviársela al cliente por correo o WhatsApp.
 
 ### ¿Qué pasa si das un descuento grande?
-Si tu empresa activó **Configuración → Descuentos**, según el mayor descuento de un renglón se piden aprobaciones automáticas por **GP Mensajes**:
+Si tu empresa activó **Configuración → Descuentos**, según el mayor descuento de un renglón se piden aprobaciones automáticas por **ACEXPRO Mensajes**:
 - **Desde 25 %:** aprueba el Aprobador 1.
 - **Desde 50 %:** aprueban el 1 y el 2.
 - **Desde 75 %:** aprueban los tres.
@@ -72,7 +72,7 @@ Si tu empresa activó **Configuración → Descuentos**, según el mayor descuen
 Cada **Pedido en firme** (de un vendedor, de la tienda en línea o de una cotización aceptada) **aparta automáticamente la mercancía durante 24 horas hábiles** (sábados y domingos no cuentan; ej. viernes 5:00 p. m. → lunes 5:00 p. m.):
 - Mientras esté apartado, **nadie más puede vender esas unidades** (ni otra factura, ni POS, ni Tienda, ni Manufactura).
 - Si el cliente **ya pagó** (pago en línea o comprobante cargado por el vendedor), la reserva **no vence**.
-- Si pasan las 24 h hábiles sin facturarse, la mercancía se libera, el pedido pasa a **VENCIDO** y avisa por GP Mensajes. Para retomarlo, Facturación pulsa **«Hacer de nuevo»** (vuelve a apartar si aún hay stock).
+- Si pasan las 24 h hábiles sin facturarse, la mercancía se libera, el pedido pasa a **VENCIDO** y avisa por ACEXPRO Mensajes. Para retomarlo, Facturación pulsa **«Hacer de nuevo»** (vuelve a apartar si aún hay stock).
 
 ### Comisiones sin discusiones a fin de mes
 ![Comisiones de vendedores](../presentacion/img/pedidos-comisiones.png)
@@ -91,12 +91,12 @@ Cada **Pedido en firme** (de un vendedor, de la tienda en línea o de una cotiza
 4. **Cobrar:** Pulsa **Cobrar**. Puedes combinar formas de pago (ej. parte en USD efectivo, parte en Bs punto de venta). Usa el botón **«Exacto»** para completar lo que falta.
    - Si cobras en divisas y la empresa es contribuyente especial, el **IGTF del 3 %** se calcula solo sobre lo que se queda la empresa (no sobre el vuelto).
    - Al confirmar, se emite la factura fiscal, se imprime el ticket térmico y se abre la gaveta automáticamente.
-5. **Cerrar turno:** Al final del día, cuenta el dinero real por cada forma de pago y escríbelo. GesPro compara contra lo esperado y registra cualquier sobrante o faltante para el supervisor.
+5. **Cerrar turno:** Al final del día, cuenta el dinero real por cada forma de pago y escríbelo. ACEXPRO compara contra lo esperado y registra cualquier sobrante o faltante para el supervisor.
 
 ### ¿Qué hago si se cae internet en medio de la cola?
 - **No detengas la caja.** El indicador superior se pondrá en **rojo** y podrás seguir vendiendo con el catálogo guardado al abrir el turno.
 - El cliente recibe un **Comprobante Provisional (`PRV-…`)**.
-- Al volver internet, GesPro envía y factura automáticamente cada venta (sin duplicarlas). *Nota: no puedes cerrar el turno mientras queden ventas sin sincronizar o por revisar.*
+- Al volver internet, ACEXPRO envía y factura automáticamente cada venta (sin duplicarlas). *Nota: no puedes cerrar el turno mientras queden ventas sin sincronizar o por revisar.*
 
 ---
 
@@ -117,7 +117,7 @@ Cada **Pedido en firme** (de un vendedor, de la tienda en línea o de una cotiza
 
 ## ⚠️ 5 Errores Clásicos en Ventas (y Cómo Evitarlos)
 
-| Error clásico | Qué pasa en GesPro | Cómo hacerlo bien |
+| Error clásico | Qué pasa en ACEXPRO | Cómo hacerlo bien |
 |---|---|---|
 | Intentar facturar una cotización sin aceptarla | El sistema no lo permite | Abre la cotización → **«El cliente la aceptó»** → luego se factura el Pedido en CxC |
 | Dejar un pedido sin facturar más de 24 h hábiles | La reserva caduca y otro puede vender esa mercancía | Revisa el contador de **Pedidos por facturar** o registra el pago si el cliente ya pagó |
@@ -138,6 +138,6 @@ Cada **Pedido en firme** (de un vendedor, de la tienda en línea o de una cotiza
 
 ## 📌 Chuleta Rápida (1 minuto)
 - **Flujo estándar:** `Prospecto → Oportunidad → Cotización → [Aceptada] → Pedido (aparta 24 h hábiles) → Factura (en CxC)`.
-- **Descuentos grandes en cotización:** 25 % / 50 % / 75 % piden aprobación por GP Mensajes.
+- **Descuentos grandes en cotización:** 25 % / 50 % / 75 % piden aprobación por ACEXPRO Mensajes.
 - **POS sin internet:** Sigue vendiendo (`PRV-…`) y sincroniza solo al volver la red.
 - **¿Dudas en un campo?** Pulsa el ícono **`ⓘ`** junto al título o el botón **`?`** arriba a la derecha.

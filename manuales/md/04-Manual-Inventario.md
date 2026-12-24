@@ -1,5 +1,5 @@
 # Manual del Usuario · Módulo 4: Inventario
-**GesPro Administrativo v5.7.0 · Guía Práctica del Estudiante**
+**ACEXPRO v5.7.0 · Guía Práctica del Estudiante**
 
 > **Tu misión en este módulo:** Saber en todo momento qué mercancía tienes, dónde está, cuánto vale al costo promedio ponderado, qué está apartado por pedidos, cómo reponer faltantes y cómo documentar cada salida con Notas de despacho sin descuadrar la contabilidad.  
 > **🎬 Videos de repaso de este módulo (`-WhatsApp.mp4` disponibles):** `15-Inventario` (`1:41`) · *opcionales:* `16-Manufactura` (`1:53`) · `17-Sucursales` (`1:20`).
@@ -22,7 +22,7 @@ En **Operaciones → Inventario** encontrarás pestañas organizadas para contro
 | **Listas de precios** | Listas de precios de proveedores para comparar y presupuestar reposiciones. |
 | **Transferencias** | Mover mercancía de un almacén a otro (sin asiento contable, porque el valor total de la empresa no cambia). |
 | **Notas de despacho** | **Órdenes de entrega** (ventas) y **Guías de despacho** (donaciones, muestras con solicitante, traslados, consignación). |
-| **Almacenes** | Gestión de almacenes, su sucursal asociada y su **Encargado de despachar** (recibe avisos en GP Mensajes). |
+| **Almacenes** | Gestión de almacenes, su sucursal asociada y su **Encargado de despachar** (recibe avisos en ACEXPRO Mensajes). |
 
 *(Módulos hermanos bajo Operaciones: **Manufactura** para recetas y órdenes de producción, y **Sucursales** para gestionar varias sedes).*
 
@@ -32,7 +32,7 @@ En **Operaciones → Inventario** encontrarás pestañas organizadas para contro
 
 ![Catálogo de artículos](../presentacion/img/inventario-articulos.png)
 
-### Cómo calcula GesPro el costo (Costo Promedio Ponderado)
+### Cómo calcula ACEXPRO el costo (Costo Promedio Ponderado)
 - Cada vez que entra mercancía por una compra (o producción), el costo promedio se recalcula automáticamente:
   $$\text{Nuevo costo promedio} = \frac{(\text{Existencia actual} \times \text{Costo anterior}) + (\text{Cantidad nueva} \times \text{Costo nuevo})}{\text{Existencia total}}$$
 - Al vender, ese costo promedio es el que sale al **Costo de ventas** en contabilidad. Por eso el costo promedio **nunca se teclea a mano** en la ficha del artículo: tocarlo descuadraría el inventario contra el balance.
@@ -48,7 +48,7 @@ Si migraste existencias desde un sistema viejo sin ponerles costo, esas unidades
 
 ### Papeles de cada artículo y Moneda de Precios
 - Dentro de cualquier artículo puedes adjuntar hasta 6 MB en PDF o imagen (factura original, garantía, manual, certificado): viajan siempre con la ficha.
-- Si tu contabilidad va en bolívares pero fijas precios en dólares (`MONEDA_PRECIOS = USD`), escribes el precio y costo en USD y GesPro convierte automáticamente a la tasa BCV del día al facturar o guardar el kardex.
+- Si tu contabilidad va en bolívares pero fijas precios en dólares (`MONEDA_PRECIOS = USD`), escribes el precio y costo en USD y ACEXPRO convierte automáticamente a la tasa BCV del día al facturar o guardar el kardex.
 
 ---
 
@@ -63,7 +63,7 @@ Cuando algo no cuadra en almacén, **empieza siempre en `Inventario → Kardex`*
 
 ### Existencias vs Disponible («Apartado por pedidos»)
 - En **Existencias por almacén**, revisa el cuadro **«Apartado por pedidos»**: muestra Existencia total, unidades apartadas por pedidos firmes (con su hora exacta de vencimiento de 24 h hábiles) y lo realmente **Disponible**.
-- GesPro impide vender o producir por encima de lo disponible para evitar sobreventas.
+- ACEXPRO impide vender o producir por encima de lo disponible para evitar sobreventas.
 
 ---
 
@@ -79,7 +79,7 @@ Cuando algo no cuadra en almacén, **empieza siempre en `Inventario → Kardex`*
 
 ### Órdenes de compra y Recepción de mercancía
 1. En **Alertas de stock** ves los artículos en o bajo el stock mínimo.
-2. En **Órdenes de compra**, pulsa **«Generar por faltantes»**: GesPro arma automáticamente borradores agrupados por el proveedor habitual de cada artículo (también puede hacerlo el **Agente de Compras** según horario).
+2. En **Órdenes de compra**, pulsa **«Generar por faltantes»**: ACEXPRO arma automáticamente borradores agrupados por el proveedor habitual de cada artículo (también puede hacerlo el **Agente de Compras** según horario).
 3. El encargado revisa, edita cantidades si hace falta y pulsa **«Revisar y aprobar»**.
 4. Cuando llega el camión, en **Recepción de mercancía** (o desde la orden aprobada → **«Registrar recepción»**) se registra lo que entró realmente (puede ser recepción parcial).
 
@@ -97,7 +97,7 @@ En **Inventario → Notas de despacho** salen los documentos físicos que acompa
 | **Traslado** | Guía de despacho | Botón **«Nueva nota de despacho»** | Sí (de almacén origen a destino) | No |
 | **Préstamo / Consignación** | Guía de despacho | Botón **«Nueva nota de despacho»** | Pasa al almacén destino (ej. Consignación) | No |
 
-- **Control de muestras y donaciones:** En *Muestra* o *Donación*, el campo **«Solicitante»** es obligatorio (quién lo pidió: vendedor, gerente, médico…). Al buscar su nombre en la lista de Notas de despacho, GesPro suma arriba cuántas muestras pidió y cuánto costaron.
+- **Control de muestras y donaciones:** En *Muestra* o *Donación*, el campo **«Solicitante»** es obligatorio (quién lo pidió: vendedor, gerente, médico…). Al buscar su nombre en la lista de Notas de despacho, ACEXPRO suma arriba cuántas muestras pidió y cuánto costaron.
 - Cuando el encargado del almacén entrega físicamente las cajas, abre la nota y pulsa **«Marcar despachada»**.
 
 ---
@@ -121,7 +121,7 @@ En **Operaciones → Manufactura**:
 | Usar «Ajustar existencia» (salida + entrada) en vez de «Transferir» | Genera dos asientos innecesarios de merma/ajuste y ensucia resultados | Usa siempre **Transferir** para mover stock entre tus almacenes |
 | Sacar muestras o regalos «de palabra» sin documento | Faltantes inexplicables en el conteo de fin de mes | Emite una **Nota de despacho (Muestra)** indicando el **Solicitante** |
 | Ignorar el cuadro «Apartado por pedidos» | Crees que sobra mercancía y te sorprende que el sistema bloquee la venta | Mira siempre la columna **Disponible** (= Existencia − Apartado) |
-| Dejar un almacén sin «Encargado de despachar» | Nadie recibe el aviso inmediato en GP Mensajes al aprobarse una factura | Configura el encargado en **Inventario → Almacenes → Editar** |
+| Dejar un almacén sin «Encargado de despachar» | Nadie recibe el aviso inmediato en ACEXPRO Mensajes al aprobarse una factura | Configura el encargado en **Inventario → Almacenes → Editar** |
 
 ---
 

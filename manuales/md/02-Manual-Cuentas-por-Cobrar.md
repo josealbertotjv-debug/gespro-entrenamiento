@@ -1,5 +1,5 @@
 # Manual del Usuario · Módulo 2: Cuentas por Cobrar
-**GesPro Administrativo v5.7.0 · Guía Práctica del Estudiante**
+**ACEXPRO v5.7.0 · Guía Práctica del Estudiante**
 
 > **Tu misión en este módulo:** Facturar sin errores de numeración fiscal, controlar el crédito y los bloqueos por mora, cobrar en bolívares o divisas (con IGTF y retenciones de IVA/ISLR) y usar la cartera para cobrar más rápido.  
 > **🎬 Videos de repaso de este módulo (`-WhatsApp.mp4` disponibles):** `10-Clientes` (`1:46`) · `05-Facturacion-de-clientes` (`2:04`) · `08-Cuentas-por-cobrar` (`1:58`) · `14-Comprobantes-de-pago` (`1:28`) · `12-Autorizaciones` (`1:13`).
@@ -28,7 +28,7 @@ Encontrarás estas secciones y pestañas clave:
 ![Listado de clientes](../presentacion/img/clientes-listado.png)
 
 Al crear un cliente en **Clientes → Nuevo cliente**:
-1. **Escribe primero el RIF/Identificación:** GesPro deduce automáticamente la **Condición fiscal** por el prefijo (`V/P` persona natural, `J/C` persona jurídica, `G` ente público, `E` extranjero residente). Si tienen el puente SENIAT o el botón **«Leer el RIF (PDF o foto)»**, rellena datos y dirección fiscal automáticamente.
+1. **Escribe primero el RIF/Identificación:** ACEXPRO deduce automáticamente la **Condición fiscal** por el prefijo (`V/P` persona natural, `J/C` persona jurídica, `G` ente público, `E` extranjero residente). Si tienen el puente SENIAT o el botón **«Leer el RIF (PDF o foto)»**, rellena datos y dirección fiscal automáticamente.
 2. **Vendedor (obligatorio):** Define qué vendedor sale impreso en la factura y quién cobra la comisión.
 3. **Días de crédito y Límite de crédito:** Calcula automáticamente la fecha de vencimiento de cada factura.
 4. **Bloqueo por facturas vencidas (⚠️ ¡Cuidado con el cero!):**
@@ -76,7 +76,7 @@ Al crear un cliente en **Clientes → Nuevo cliente**:
 ### 5.1 Cobro directo (con o sin IGTF)
 1. Abre la factura y pulsa **«Registrar cobro»** (o ve a la pestaña **Cobros**).
 2. Elige la **cuenta bancaria** donde entró el dinero, la fecha, el método y **copia la referencia bancaria exacta** *(clave para que el banco concilie solo después)*.
-3. **Si la cuenta es en divisas y tu empresa es contribuyente especial:** GesPro calcula automáticamente el **3 % de IGTF** encima de lo aplicado a facturas (ej. para saldar una factura de $100, el cliente paga $103: $100 cancelan la factura y $3 van a *IGTF percibido por enterar*).
+3. **Si la cuenta es en divisas y tu empresa es contribuyente especial:** ACEXPRO calcula automáticamente el **3 % de IGTF** encima de lo aplicado a facturas (ej. para saldar una factura de $100, el cliente paga $103: $100 cancelan la factura y $3 van a *IGTF percibido por enterar*).
 4. Reparte el monto entre una o varias facturas. Si el cliente pagó de más, elige si el sobrante queda como **Anticipo del cliente** o (si eres Tesorería/Contabilidad/Admin) como **Diferencial cambiario**.
 5. **¿Te equivocaste en un cobro?** Un cobro no se edita: ábrelo y usa **«Anular y registrar de nuevo»** (te precarga todos los datos para corregir solo el error; no aplica si ya está conciliado con el banco).
 
@@ -85,7 +85,7 @@ Cuando un cliente especial te retiene el **75 % o 100 % del IVA** (o ISLR):
 1. Registra primero en **Cobros** únicamente el dinero neto que entró al banco. La factura quedará debiendo justo lo retenido.
 2. Cuando llegue el comprobante del cliente, ve a **Cuentas por cobrar → Retenciones recibidas → «Registrar retención recibida»**.
 3. Elige cliente, tipo (**IVA** o **ISLR**), número de comprobante (14 dígitos en IVA: `AAAAMM + secuencia`) y fecha.
-4. Marca las facturas afectadas (GesPro propone el monto en bolívares según la ficha; ajústalo si el papel dice otra cifra), adjunta el PDF/foto y pulsa **«Registrar»**.
+4. Marca las facturas afectadas (ACEXPRO propone el monto en bolívares según la ficha; ajústalo si el papel dice otra cifra), adjunta el PDF/foto y pulsa **«Registrar»**.
 5. **Resultado automático:** La factura baja su saldo sin tocar bancos, se contabiliza tu crédito fiscal y el número sale directo en el **Libro de Ventas**.
 
 ---

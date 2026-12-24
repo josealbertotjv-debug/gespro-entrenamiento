@@ -1,5 +1,5 @@
 # Manual del Usuario · Módulo 6: Bancos y Conciliación
-**GesPro Administrativo v5.7.0 · Guía Práctica del Estudiante**
+**ACEXPRO v5.7.0 · Guía Práctica del Estudiante**
 
 > **Tu misión en este módulo:** Controlar el saldo real de tus bancos y cajas en cada moneda, vigilar la pérdida por devaluación en bolívares, conciliar cualquier estado de cuenta en minutos hasta dejar la diferencia en **0,00** y activar el Agente de conciliación para que trabaje por ti todos los días.  
 > **🎬 Videos de repaso de este módulo:** `13-Bancos-y-conciliacion` (`1:45`, resumen general, también en `-WhatsApp.mp4`) + `video/gespro-conciliacion.mp4` (`5:50`, los 7 pasos en detalle + Agente).
@@ -25,9 +25,9 @@ En **Tesorería → Bancos y conciliación** tienes todo el control del dinero:
 ![Cuentas bancarias y movimientos](../presentacion/img/01-cuentas.png)
 
 ### Al crear una cuenta bancaria (`Nueva cuenta`)
-- Escribe el **número de cuenta exactamente** como aparece en el estado de cuenta de tu banco (GesPro lo usa para impedir que importes por error el extracto de otra cuenta).
+- Escribe el **número de cuenta exactamente** como aparece en el estado de cuenta de tu banco (ACEXPRO lo usa para impedir que importes por error el extracto de otra cuenta).
 - Asocia su **moneda** (una vez tenga movimientos, la moneda queda fija), su **cuenta contable** (`11…`), su **plantilla de pago** (si harás lotes masivos) y marca **«sujeta a IGTF»** si corresponde.
-- **Columna «Devaluación» (oro puro para gerencia):** Si operas en bolívares y dólares, GesPro muestra automáticamente cuánto perdió de valor cada saldo quieto en bolívares desde la última tasa BCV, tanto en **%** como en **dinero real**. *(Es un dato gerencial para decidir compra de divisas o pagos; no genera asiento contable).*
+- **Columna «Devaluación» (oro puro para gerencia):** Si operas en bolívares y dólares, ACEXPRO muestra automáticamente cuánto perdió de valor cada saldo quieto en bolívares desde la última tasa BCV, tanto en **%** como en **dinero real**. *(Es un dato gerencial para decidir compra de divisas o pagos; no genera asiento contable).*
 
 ### ¿Se puede corregir el Saldo Inicial de una cuenta?
 Depende del estado de la cuenta (en `Cuentas y saldos → Editar`):
@@ -66,7 +66,7 @@ Depende del estado de la cuenta (en `Cuentas y saldos → Editar`):
 ### Paso 4 · Ejecutar el «Cruce automático»
 ![Cruce automático](../presentacion/img/08-cruce-auto.png)
 - Pulsa **«Cruce automático»** en la cabecera.
-- En segundos, GesPro empareja todas las partidas que coinciden por **importe exacto, tipo (ingreso/egreso), tolerancia de fecha y similitud de referencia**. Normalmente resuelve el 80–95 % del mes en un clic y te deja a la vista solo las excepciones.
+- En segundos, ACEXPRO empareja todas las partidas que coinciden por **importe exacto, tipo (ingreso/egreso), tolerancia de fecha y similitud de referencia**. Normalmente resuelve el 80–95 % del mes en un clic y te deja a la vista solo las excepciones.
 
 ### Paso 5 · Emparejar a mano las excepciones
 - Si un cobro o pago entró en el banco varios días después o con otra referencia, haz clic en la fila de la **izquierda (Libro)**, haz clic en su pareja de la **derecha (Extracto)** y pulsa **«Conciliar las dos partidas seleccionadas»**.
@@ -77,7 +77,7 @@ Depende del estado de la cuenta (en `Cuentas y saldos → Editar`):
 - Cuando el banco cobró mantenimiento, comisión por transferencia, IGTF bancario o abonó intereses que aún no estaban en tu libro:
   1. Pulsa **«Registrar»** junto a esa línea del extracto.
   2. Elige la cuenta contable de contrapartida (ej. *Comisiones y gastos bancarios*).
-  3. Pulsa **«Registrar y conciliar»**. GesPro crea el movimiento en el libro, **genera el asiento contable cuadrado** y lo concilia al instante.
+  3. Pulsa **«Registrar y conciliar»**. ACEXPRO crea el movimiento en el libro, **genera el asiento contable cuadrado** y lo concilia al instante.
 
 ### Paso 7 · Transferencias devueltas y Cierre en 0,00
 ![Conciliación cuadrada](../presentacion/img/12-cuadrada.png)
@@ -101,7 +101,7 @@ A veces pagas a un proveedor, el banco rechaza/devuelve el dinero por el mismo m
 No esperes al día 30 del mes para conciliar. En **Configuración → Agentes → Conciliación bancaria**:
 1. Enciéndelo y configura tus horarios (ej. `8:00 a. m.` y `4:00 p. m.`) y las cuentas a vigilar.
 2. **Qué hace solo por ti:**
-   - Recuerda por correo y **GP Mensajes** a quien descarga los estados de cuenta si falta cargar el extracto del día.
+   - Recuerda por correo y **ACEXPRO Mensajes** a quien descarga los estados de cuenta si falta cargar el extracto del día.
    - Apenas alguien sube un extracto, ejecuta el **cruce automático** solo.
    - Envía un **informe separado por área** con lo que no cruzó: ingresos sin registrar → a **CxC**; egresos sin registrar → a **CxP**; comisiones/IGTF/intereses → a **Bancos** (¡incluso avisa si un monto coincide exactamente con una factura abierta!).
 3. **Regla de seguridad:** El agente **prepara, cruza y avisa, pero nunca contabiliza ni cierra** sin decisión humana.
@@ -115,7 +115,7 @@ No esperes al día 30 del mes para conciliar. En **Configuración → Agentes �
 | Crear un asiento de gasto y otro de ingreso para una transferencia devuelta | Infla falsamente tus gastos e ingresos en el Estado de Resultados | Usa **«Compensar con su devolución»** en conciliación y **«Corregir referencia»** en el pago |
 | Intentar cerrar la conciliación con diferencia distinta de `0,00` | El sistema bloquea el cierre (casi siempre faltan comisiones/notas del banco) | Revisa líneas pendientes del extracto y usa **«Registrar»** en comisiones/intereses |
 | Importar un extracto en dólares dentro de una cuenta en bolívares | El sistema te detiene avisando la cuenta y moneda correcta | Verifica siempre la cuenta elegida arriba en el modal de importación |
-| Querer anular un cobro o pago que ya está conciliado | GesPro lo impide para no romper una conciliación | Si está abierta, pulsa **«Deshacer»** en el cruce; si está cerrada, ajusta en el período siguiente |
+| Querer anular un cobro o pago que ya está conciliado | ACEXPRO lo impide para no romper una conciliación | Si está abierta, pulsa **«Deshacer»** en el cruce; si está cerrada, ajusta en el período siguiente |
 | Dejar acumular un mes entero sin subir extractos | Cierres estresantes con cientos de partidas sin recordar de quién eran | Sube el extracto a diario o semanalmente y activa el **Agente de conciliación bancaria** |
 
 ---

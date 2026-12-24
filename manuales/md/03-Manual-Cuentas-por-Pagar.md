@@ -1,5 +1,5 @@
 # Manual del Usuario · Módulo 3: Cuentas por Pagar
-**GesPro Administrativo v5.7.0 · Guía Práctica del Estudiante**
+**ACEXPRO v5.7.0 · Guía Práctica del Estudiante**
 
 > **Tu misión en este módulo:** Registrar facturas de proveedores en segundos (incluso leyendo PDFs/fotos con IA), validar el comprobante previo, calcular retenciones de IVA e ISLR sin errores, controlar reintegros y enviar pagos masivos al banco respetando el control interno.  
 > **🎬 Videos de repaso de este módulo (`-WhatsApp.mp4` disponibles):** `11-Proveedores` (`1:28`) · `06-Facturacion-de-proveedores` (`2:12`) · `09-Cuentas-por-pagar` (`1:31`) · `07-Pago-a-proveedores` (`1:48`).
@@ -29,7 +29,7 @@ En el menú **Ciclo comercial** tienes herramientas especializadas para separar 
    - Si al proveedor se le paga en efectivo (o es un organismo sin transferencia), marca **«Se le paga en efectivo»** en *Forma de pagarle* (no pedirá datos bancarios ni entrará en lotes).
 2. **Condición fiscal y retenciones (⚠️ ¡Clave para ISLR!):**
    - Configura su **% de retención de IVA** (75 % o 100 %) y su **concepto de ISLR** según el tabulador del Decreto 1.808.
-   - **Proveedores extranjeros:** Nunca los dejes como «Extranjero» a secas; elige **«Persona natural no residente»** o **«Persona jurídica no domiciliada»** (de lo contrario GesPro no puede aplicar la tabla correcta de ISLR ni permite retenerles).
+   - **Proveedores extranjeros:** Nunca los dejes como «Extranjero» a secas; elige **«Persona natural no residente»** o **«Persona jurídica no domiciliada»** (de lo contrario ACEXPRO no puede aplicar la tabla correcta de ISLR ni permite retenerles).
 
 ---
 
@@ -51,7 +51,7 @@ En el menú **Ciclo comercial** tienes herramientas especializadas para separar 
 3. Guarda en **Borrador**.
 
 ### El Comprobante de Pago y Retención Previo (`CPR-…`)
-- Apenas guardas el borrador de la factura del proveedor, GesPro genera automáticamente el **Comprobante previo (`CPR-…`)**: desglosa base imponible, IVA, retenciones de IVA/ISLR estimadas y el **neto real a pagar**.
+- Apenas guardas el borrador de la factura del proveedor, ACEXPRO genera automáticamente el **Comprobante previo (`CPR-…`)**: desglosa base imponible, IVA, retenciones de IVA/ISLR estimadas y el **neto real a pagar**.
 - Pulsa **«Copiar enlace»** y envíaselo al proveedor (página de solo lectura válida por 30 días) para que confirme los cálculos antes de pagar. Si modificas la factura, el enlace viejo caduca y nace uno nuevo.
 - Al pulsar **«Aprobar / Asentar»**: entra la mercancía al almacén (recalculando el **costo promedio**), nace la deuda en CxP y se genera el asiento contable.
 
@@ -64,7 +64,7 @@ Cuando un socio/accionista paga de su bolsillo una factura de proveedor:
 1. Registra y aprueba la factura del proveedor **como siempre** (con el gasto en su cuenta real — **NUNCA** pongas la cuenta de accionistas en el renglón de gasto).
 2. Haz las retenciones primero si aplican.
 3. Abre la factura aprobada y pulsa **«Pagada por un accionista»** → indica quién pagó, fecha y monto.
-- **Qué hace GesPro:** Salda la factura (nadie la pagará dos veces), mueve la deuda de *Proveedores* a *Cuentas por pagar Accionistas* y **no saca dinero de ningún banco**. Cuando la empresa le devuelva el dinero al socio, se registra un movimiento de banco contra esa cuenta.
+- **Qué hace ACEXPRO:** Salda la factura (nadie la pagará dos veces), mueve la deuda de *Proveedores* a *Cuentas por pagar Accionistas* y **no saca dinero de ningún banco**. Cuando la empresa le devuelva el dinero al socio, se registra un movimiento de banco contra esa cuenta.
 
 ### 4.2 «Retenciones por reintegrar» (Proveedor que exige el 100 %)
 Algunos proveedores cobran la factura entera sin dejar descontar la retención y devuelven el monto retenido días después:
@@ -79,7 +79,7 @@ Algunos proveedores cobran la factura entera sin dejar descontar la retención y
 1. Entra a **Pago a proveedores** (o **Cuentas por pagar → Pagar facturas**) y selecciona el proveedor.
 2. Verás todas sus facturas pendientes, días vencidos y retenciones calculadas automáticamente:
    - **IVA:** según % de la ficha (75 % o 100 %; lo exento se separa automáticamente en *Sin derecho a crédito*).
-   - **ISLR:** según el tabulador del **Decreto 1.808**. *(Para empresas no domiciliadas en filas T-2, GesPro aplica automáticamente la **Tarifa 2 acumulativa anual**: 15 %, 22 % y 34 % restando lo ya retenido en el año).*
+   - **ISLR:** según el tabulador del **Decreto 1.808**. *(Para empresas no domiciliadas en filas T-2, ACEXPRO aplica automáticamente la **Tarifa 2 acumulativa anual**: 15 %, 22 % y 34 % restando lo ya retenido en el año).*
 3. Marca las facturas a pagar (puedes pagar el saldo completo o un monto parcial, y las retenciones se prorratean).
 4. Elige la cuenta bancaria (solo muestra cuentas de la misma moneda), fecha, método y referencia. Verifica el neto a transferir y pulsa **«Generar pago»**.
 5. **Emitir comprobantes fiscales:** Abre el pago en la pestaña **Pagos** → pulsa **«Emitir comprobante de IVA»** y/o **«… de ISLR»** → verifica fecha de emisión y escribe la **fecha de aplicación** (obligatoria) → imprime el PDF (con logo, firma y sello configurados en `Configuración → Retenciones`) o pulsa **«Enviar por correo»** al proveedor.
@@ -95,7 +95,7 @@ Para pagar a 10, 30 o 100 proveedores sin teclear transferencias a mano:
 2. **Tesorería** entra a **Bancos → Pago masivo (archivo al banco)** (o **Lotes al banco**), agrupa esos pagos y elige la plantilla del banco (ancho fijo o delimitado por `;`).
 3. Revisa la **Vista previa** del archivo, genera el archivo de texto (queda con huella criptográfica SHA-256) y súbelo al portal del banco.
 4. Sigue el ciclo de vida: `BORRADOR → GENERADO → ENVIADO → CONFIRMADO`.
-   - *Regla de control interno:* Quien registra facturas/pagos en compras **no** es quien genera y envía el archivo al banco; GesPro impone esta separación por permisos.
+   - *Regla de control interno:* Quien registra facturas/pagos en compras **no** es quien genera y envía el archivo al banco; ACEXPRO impone esta separación por permisos.
    - Si anulas un lote antes de enviarlo, sus pagos vuelven a estar disponibles.
 
 ---
