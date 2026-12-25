@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cuestionario y Ensayos · Vendedor (CRM) · ACEXPRO</title>
+<title>Cuestionario y Ensayos · Vendedor (CRM) · GesPro Administrativo</title>
 <style>
   :root {
     --navy: #0a2140; --navy2: #0e3159; --blue: #1a5da8; --sky: #3a8ae0;
@@ -192,7 +192,7 @@
       <table class="rubric">
         <thead><tr><th>Criterio</th><th>Peso</th><th>Qué evalúa</th></tr></thead>
         <tbody>
-          <tr><td><strong>Precisión en ACEXPRO</strong></td><td>4 pts</td><td>Nombra pestañas, botones y reglas reales del CRM sin confundir conceptos.</td></tr>
+          <tr><td><strong>Precisión en GesPro</strong></td><td>4 pts</td><td>Nombra pestañas, botones y reglas reales del CRM sin confundir conceptos.</td></tr>
           <tr><td><strong>Aplicación práctica</strong></td><td>3 pts</td><td>Aterriza ejemplos, pasos, textos o métricas aplicables mañana mismo.</td></tr>
           <tr><td><strong>Criterio comercial</strong></td><td>3 pts</td><td>Argumentación clara, lógica de seguimiento y control interno.</td></tr>
         </tbody>
@@ -212,8 +212,8 @@ const QUESTIONS = [
   { v: '01 · Tablero', q: '¿Qué botón del Tablero te permite hacer preguntas en lenguaje natural sobre las cifras mostradas en pantalla?',
     opts: ['«Exportar CSV»', '«✦ Preguntar a la IA»', '«Recalcular pronóstico»', '«Generar orden»'], ok: 1,
     exp: 'El botón «✦ Preguntar a la IA» arriba a la derecha responde directamente sobre las cifras del período filtrado.' },
-  { v: '02 · Embudo', q: 'Al arrastrar una tarjeta del Embudo y soltarla en ✕ Perdida, ¿qué dato exige obligatoriamente ACEXPRO?',
-    opts: ['Una factura anulada', 'El motivo de pérdida (y opcionalmente el competidor)', 'Aprobación del gerente por ACEXPRO Mensajes', 'Una nota de crédito'], ok: 1,
+  { v: '02 · Embudo', q: 'Al arrastrar una tarjeta del Embudo y soltarla en ✕ Perdida, ¿qué dato exige obligatoriamente GesPro?',
+    opts: ['Una factura anulada', 'El motivo de pérdida (y opcionalmente el competidor)', 'Aprobación del gerente por GP Mensajes', 'Una nota de crédito'], ok: 1,
     exp: 'El motivo es obligatorio porque alimenta el cuadro «Por qué se pierden» del Tablero.' },
   { v: '02 · Embudo', q: '¿Qué etiqueta en una tarjeta del Embudo advierte que el negocio corre riesgo de enfriarse por falta de seguimiento?',
     opts: ['«bloqueado por mora»', '«sin próxima acción» (o «N d sin movimiento»)', '«borrador pendiente»', '«sin comprobante»'], ok: 1,
@@ -244,14 +244,14 @@ const QUESTIONS = [
     exp: 'Clientes 360 concentra toda la información comercial y financiera del cliente, nunca cuentas personales de empleados.' },
   { v: '07 · Cotizaciones', q: 'Tu empresa exige Aprobador 1 desde 25 % de descuento y un vendedor cotiza con 30 %. ¿Qué pasa mientras espera decisión?',
     opts: ['Se puede imprimir y aceptar normalmente', 'Queda en «Descuento por aprobar» y no se puede imprimir ni aceptar', 'Se borra sola a los 5 minutos', 'Se aprueba sola a medianoche'], ok: 1,
-    exp: 'Mientras espera aprobación (aviso por ACEXPRO Mensajes), el sistema bloquea imprimir el PDF y aceptar la cotización.' },
+    exp: 'Mientras espera aprobación (aviso por GP Mensajes), el sistema bloquea imprimir el PDF y aceptar la cotización.' },
   { v: '07 · Cotizaciones', q: '¿Se puede facturar directo una cotización o aceptar una cotización que ya venció?',
     opts: ['Sí a ambas', 'No: primero se acepta (nace Pedido) y una cotización vencida no se puede aceptar', 'Sólo en montos pequeños', 'Sí desde el Embudo'], ok: 1,
     exp: 'La cotización nunca se transforma: al aceptarla nace un Pedido en firme; si venció, debe emitirse una nueva a precios de hoy.' },
   { v: '08 · Pedidos', q: 'Un pedido sin pago se crea el viernes a las 5:00 p. m. ¿Hasta cuándo queda apartada su mercancía?',
     opts: ['Sábado 5:00 p. m.', 'Lunes 5:00 p. m. (24 horas hábiles; sábado y domingo no cuentan)', 'Para siempre', 'Los pedidos no apartan stock'], ok: 1,
     exp: 'La mercancía queda apartada durante 24 horas hábiles. Si el cliente ya pagó, la reserva no vence.' },
-  { v: '08 · Pedidos', q: 'Si administración rechaza un pedido que había ganado una oportunidad del CRM, ¿qué hace ACEXPRO automáticamente?',
+  { v: '08 · Pedidos', q: 'Si administración rechaza un pedido que había ganado una oportunidad del CRM, ¿qué hace GesPro automáticamente?',
     opts: ['Libera el stock, crea tarea hoy al vendedor con el motivo y reabre la oportunidad', 'Mantiene el stock apartado 7 días', 'Elimina al cliente', 'Genera una nota de crédito'], ok: 0,
     exp: 'Rechazar libera el inventario de inmediato, avisa en agenda al vendedor y devuelve el negocio a abierto.' },
   { v: '09 · Carteras', q: 'Un vendedor nuevo entra a /vendedores antes de que le asignes clientes en Carteras. ¿Qué verá?',
@@ -266,7 +266,7 @@ const QUESTIONS = [
   { v: '10 · Ruta y visitas', q: '¿Qué hace el Asistente de voz en Cierre de visitas cuando la empresa lo activa?',
     opts: ['Graba llamadas todo el día', 'Permite dictar la visita en voz alta para rellenar el formulario (el vendedor revisa antes de guardar; la grabación no se guarda)', 'Envía correos masivos solos', 'Cambia precios de lista'], ok: 1,
     exp: 'Ahorra teclear en la calle: la IA transcribe y propone los campos, el vendedor revisa y guarda; el audio no se almacena.' },
-  { v: '11 · Comisiones', q: '¿Sobre qué base se calculan las comisiones de venta y de cobro en ACEXPRO?',
+  { v: '11 · Comisiones', q: '¿Sobre qué base se calculan las comisiones de venta y de cobro en GesPro?',
     opts: ['Total con IVA incluido', 'Siempre sobre el monto SIN IVA, en moneda base', 'Sobre el costo promedio', 'Sobre el límite de crédito'], ok: 1,
     exp: 'El IVA es dinero del fisco, no ingreso propio; por eso las comisiones siempre se calculan sin IVA.' },
   { v: '11 · Comisiones', q: 'Después de pulsar «Registrar el período» en Comisiones, ¿dónde se genera el pago hacia el banco?',
@@ -274,12 +274,12 @@ const QUESTIONS = [
     exp: 'Requiere que cada vendedor tenga su ficha de personal vinculada en Comisiones para pasar a orden de pago y lote al banco.' },
   { v: '12 · Automatización', q: 'Un prospecto inscrito en una Secuencia de 4 pasos es descartado el día 3. ¿Qué pasa con los pasos pendientes?',
     opts: ['Quedan vencidos para siempre', 'Se cancelan solos automáticamente', 'Se transfieren a otro cliente', 'Hay que llamar a soporte'], ok: 1,
-    exp: 'Al cerrarse un negocio o descartarse un prospecto, ACEXPRO cancela los pasos pendientes para no saturar tu agenda.' },
-  { v: '12 · Automatización', q: 'Si alguien que ya está en el CRM vuelve a llenar un Formulario web desde Instagram, ¿qué hace ACEXPRO?',
+    exp: 'Al cerrarse un negocio o descartarse un prospecto, GesPro cancela los pasos pendientes para no saturar tu agenda.' },
+  { v: '12 · Automatización', q: 'Si alguien que ya está en el CRM vuelve a llenar un Formulario web desde Instagram, ¿qué hace GesPro?',
     opts: ['Crea una ficha duplicada', 'No lo duplica; lo gestiona sin repetir ficha, reparte por turno y frena robots', 'Bloquea la web', 'Lo borra del CRM'], ok: 1,
     exp: 'Los formularios web evitan duplicados, asignan por turno y traen protección anti-bot integrada.' },
   { v: '13 · Marketing', q: '¿Por qué las campañas de WhatsApp usan una cola asistida en lugar de disparo masivo automático?',
-    opts: ['Porque WhatsApp bloquea envíos masivos sin su API paga; la cola prepara cada mensaje para enviarlo espaciado y marcar estado/baja', 'Porque ACEXPRO no guarda teléfonos', 'Porque solo funciona los lunes', 'Para evitar correos'], ok: 0,
+    opts: ['Porque WhatsApp bloquea envíos masivos sin su API paga; la cola prepara cada mensaje para enviarlo espaciado y marcar estado/baja', 'Porque GesPro no guarda teléfonos', 'Porque solo funciona los lunes', 'Para evitar correos'], ok: 0,
     exp: 'La cola asistida protege el número de WhatsApp de tu empresa y lleva registro exacto de enviados, omitidos y bajas.' },
   { v: '13 · Marketing', q: 'Cuando un cliente pulsa el enlace de baja en un correo de campaña, ¿qué sucede después?',
     opts: ['Sigue recibiendo si cumple el segmento', 'Queda en Marketing → Bajas y es excluido automáticamente de futuras campañas por ese canal', 'Se desactiva en Cuentas por cobrar', 'Se bloquea en la tienda'], ok: 1,
@@ -294,13 +294,13 @@ const QUESTIONS = [
 
 const CASES = [
   { id: 'c1', tag: 'Prospectos → Oportunidades → Cotizaciones → Pedidos → CxC', title: '1. El prospecto de feria que compra rápido',
-    prompt: 'Conociste a María Gómez (Clínica Norte) en un evento y te pide cotización formal de 20 cajas de guantes para esta semana. Describe el recorrido exacto en ACEXPRO desde que vuelves a la oficina hasta que la factura queda lista para cobrar.' },
+    prompt: 'Conociste a María Gómez (Clínica Norte) en un evento y te pide cotización formal de 20 cajas de guantes para esta semana. Describe el recorrido exacto en GesPro desde que vuelves a la oficina hasta que la factura queda lista para cobrar.' },
   { id: 'c2', tag: 'Cotizaciones · Aprobación de descuentos', title: '2. El descuento urgente del 40 %',
     prompt: 'Un cliente exige 40 % de descuento para cerrar hoy (tu empresa tiene Aprobador 1 desde 25 %). El vendedor emitió la cotización pero reclama que «Descargar PDF» está bloqueado. ¿Qué pasó y cómo se destraba?' },
   { id: 'c3', tag: 'Pedidos · Reservas 24h hábiles', title: '3. El pedido olvidado del jueves',
     prompt: 'El jueves a las 10:00 a. m. se aceptó una cotización (nació PED-0042, sin pago). Nadie lo facturó el jueves ni el viernes. El lunes a las 9:00 a. m. aparece VENCIDO. ¿Qué ocurrió con el inventario apartado y qué botón se usa para retomar la venta?' },
   { id: 'c4', tag: 'Comisiones', title: '4. El vendedor que pide comisión sobre el total con IVA',
-    prompt: 'Un vendedor facturó $11.600 (incluyendo 16 % de IVA) y con su 5 % esperaba $580 de comisión, pero ACEXPRO le calculó $500. ¿Cómo le explicas el cálculo exacto apoyándote en la pantalla de Comisiones?' },
+    prompt: 'Un vendedor facturó $11.600 (incluyendo 16 % de IVA) y con su 5 % esperaba $580 de comisión, pero GesPro le calculó $500. ¿Cómo le explicas el cálculo exacto apoyándote en la pantalla de Comisiones?' },
   { id: 'c5', tag: 'Ruta y visitas', title: '5. La alerta «Llegada fuera del sitio (280 m)»',
     prompt: 'Ves una alerta de llegada fuera del sitio en una farmacia dentro de un centro comercial. ¿Significa automáticamente que el vendedor mintió? ¿Qué revisas y cómo ajustas el sistema si la entrada real estaba lejos del pin?' },
   { id: 'c6', tag: 'Marketing + Tienda', title: '6. Reactivar clientes dormidos sin caer en spam',
@@ -326,18 +326,18 @@ const ESSAYS = [
     prompt: 'Diseña una secuencia completa de 4 a 5 pasos (día, canal: Llamada/Correo/WhatsApp/LinkedIn y objetivo) para prospectos que entren desde un Formulario web de Instagram, y redacta 1 plantilla usando {{primer_nombre}}, {{empresa}} y {{vendedor}}.',
     hint: 'Incluye toques espaciados (ej. Día 0 llamada/WhatsApp, Día 2 correo con catálogo, Día 5 LinkedIn/caso, Día 10 llamada de cierre), una Regla automática en evento PROSPECTO_NUEVO y menciona la cancelación automática al cerrar.' },
   { id: 'e6', tag: 'Video 10', title: 'Ensayo 6 · Supervisión justa en la calle sin resistencia del equipo',
-    prompt: '¿Cómo presentarías «Ruta y visitas» a un equipo de vendedores de campo que teme sentirse espiado, apoyándote en las protecciones de privacidad y los beneficios prácticos que trae ACEXPRO para ellos?',
+    prompt: '¿Cómo presentarías «Ruta y visitas» a un equipo de vendedores de campo que teme sentirse espiado, apoyándote en las protecciones de privacidad y los beneficios prácticos que trae GesPro para ellos?',
     hint: 'Destaca: consentimiento explícito, registro sólo durante la jornada que el vendedor inicia/termina, borrado automático a 90 días, ahorro de tiempo con «Ordenar por cercanía», «También quedan cerca» y el Asistente de voz («Contar la visita»).' },
   { id: 'e7', tag: 'Videos 06 y 13', title: 'Ensayo 7 · Plan para rescatar clientes dormidos con Marketing medible',
     prompt: 'Escoge un segmento real de clientes dormidos de tu empresa y diseña paso a paso una campaña combinando Clientes 360, Segmentos, Campaña (Correo o cola WhatsApp), cupón de descuento y etiquetas UTM para medir ventas reales.',
     hint: 'Menciona: regla sin_comprar_dias, «Ver quiénes entran», prueba previa antes de lanzar, respeto a «Bajas» y tope diario MK_TOPE_DIARIO, y medición en Marketing → Resumen.' },
   { id: 'e8', tag: 'Videos 06, 09 y 11', title: 'Ensayo 8 · Continuidad cuando un vendedor cambia de zona o sale',
-    prompt: 'Compara qué pasa cuando un vendedor se va si su cartera vivía en su WhatsApp personal vs. en ACEXPRO CRM, y describe tu plan de transición en 5 pasos usando Clientes 360, Agenda, Carteras y Comisiones.',
+    prompt: 'Compara qué pasa cuando un vendedor se va si su cartera vivía en su WhatsApp personal vs. en GesPro CRM, y describe tu plan de transición en 5 pasos usando Clientes 360, Agenda, Carteras y Comisiones.',
     hint: 'Abarca: conservación de contactos/historial en Clientes 360, reasignación limpia en Carteras sin alterar facturas pasadas, reasignación de oportunidades abiertas y liquidación final justa en Comisiones.' },
   { id: 'e9', tag: 'Videos 12 y 14', title: 'Ensayo 9 · Automatización inteligente vs. criterio humano',
-    prompt: 'En ACEXPRO, el Asistente del vendedor y las reglas automáticas preparan y avisan pero nunca cambian precios ni aprueban créditos. Reflexiona sobre qué tareas comerciales de tu empresa SÍ deben automatizarse y cuáles exigen decisión humana.',
-    hint: 'Menciona el Resumen matutino por ACEXPRO Mensajes, recordatorios de cotización por vencer y cobranza preventiva (con vista previa «Lo que se les enviaría hoy» y tope semanal) frente a negociación de precios, descuentos y crédito.' },
-  { id: 'e10', tag: 'Integración (Videos 01–14)', title: 'Ensayo 10 · Tu plan de acción de 30 días con ACEXPRO CRM',
+    prompt: 'En GesPro, el Asistente del vendedor y las reglas automáticas preparan y avisan pero nunca cambian precios ni aprueban créditos. Reflexiona sobre qué tareas comerciales de tu empresa SÍ deben automatizarse y cuáles exigen decisión humana.',
+    hint: 'Menciona el Resumen matutino por GP Mensajes, recordatorios de cotización por vencer y cobranza preventiva (con vista previa «Lo que se les enviaría hoy» y tope semanal) frente a negociación de precios, descuentos y crédito.' },
+  { id: 'e10', tag: 'Integración (Videos 01–14)', title: 'Ensayo 10 · Tu plan de acción de 30 días con GesPro CRM',
     prompt: 'Identifica los 3 cuellos de botella comerciales más costosos que tiene hoy tu área y redacta un plan concreto de 30 días indicando qué pestañas exactas del CRM usarás para resolver cada uno y con qué indicador del Tablero medirás el éxito.',
     hint: 'Sé específico: semana 1 orden de datos/carteras, semana 2 disciplina de embudo/agenda/cotizaciones, semana 3–4 automatización/marketing y revisión de tasa de cierre, ciclo de venta y clientes dormidos en el Tablero.' },
 ];
@@ -473,7 +473,7 @@ window.copyReport = async function() {
   const casosDone = CASES.filter((c) => (state.texts[c.id] || '').trim().length > 15).length;
   const essaysDone = ESSAYS.filter((e) => (state.texts[e.id] || '').trim().length > 30).length;
   const txt = [
-    `EVALUACIÓN VENDEDOR (CRM) · ACEXPRO`,
+    `EVALUACIÓN VENDEDOR (CRM) · GesPro Administrativo`,
     `Participante: ${state.meta.nombre || '—'} | Cargo: ${state.meta.cargo || '—'} | Fecha: ${state.meta.fecha || '—'}`,
     `Parte I (Selección múltiple): ${ok}/${QUESTIONS.length} (${pct} %)`,
     `Parte II (Casos prácticos respondidos): ${casosDone}/${CASES.length}`,

@@ -1,5 +1,5 @@
 # Cuestionario de Retención y Ensayos Prácticos: Vendedor (CRM)
-**ACEXPRO v5.7.0 · Evaluación Integral de la Serie de 14 Videos del CRM**
+**GesPro Administrativo v5.7.0 · Evaluación Integral de la Serie de 14 Videos del CRM**
 
 > **Objetivo:** Fijar en la memoria todo lo visto en los 14 videos del módulo **Vendedor (CRM)** pasando de la teoría a decisiones reales de trabajo.  
 > **Estructura:** 28 preguntas de opción múltiple (2 por cada video/pestaña) · 7 casos integrados «¿Qué harías tú?» · 10 ensayos aplicados con rúbrica · Clave comentada al final.  
@@ -25,10 +25,10 @@
 - D) «Generar orden»
 
 ### 02 · Embudo (`02-crm-embudo.mp4`)
-**3. [Video 02]** En el Embudo, arrastras una tarjeta de negocio y la sueltas en la caja inferior **✕ Perdida**. ¿Qué dato exige obligatoriamente ACEXPRO antes de cerrarla?
+**3. [Video 02]** En el Embudo, arrastras una tarjeta de negocio y la sueltas en la caja inferior **✕ Perdida**. ¿Qué dato exige obligatoriamente GesPro antes de cerrarla?
 - A) La factura anulada
 - B) El motivo de pérdida (y opcionalmente el competidor)
-- C) La aprobación del gerente por ACEXPRO Mensajes
+- C) La aprobación del gerente por GP Mensajes
 - D) El código de autorización del cliente
 
 **4. [Video 02]** ¿Qué alerta visual en una tarjeta del Embudo te advierte que un negocio corre riesgo de enfriarse por falta de seguimiento programado?
@@ -38,7 +38,7 @@
 - D) «sin comprobante»
 
 ### 03 · Oportunidades (`03-crm-oportunidades.mp4`)
-**5. [Video 03]** Abres una oportunidad de un cliente existente y pulsas **«Cotizar»**. ¿Qué hace ACEXPRO automáticamente cuando emites esa cotización y luego el cliente la acepta?
+**5. [Video 03]** Abres una oportunidad de un cliente existente y pulsas **«Cotizar»**. ¿Qué hace GesPro automáticamente cuando emites esa cotización y luego el cliente la acepta?
 - A) No cambia nada; debes mover la etapa manualmente
 - B) Al emitirla pasa sola a etapa de Propuesta y, cuando el cliente la acepta, la oportunidad se marca **Ganada** sola
 - C) Emite la factura fiscal de inmediato sin pasar por borrador
@@ -51,7 +51,7 @@
 - D) Facturarlo directo sin oportunidad
 
 ### 04 · Prospectos (`04-crm-prospectos.mp4`)
-**7. [Video 04]** ¿Por qué en ACEXPRO un prospecto NO se registra directamente como cliente hasta que va a comprar?
+**7. [Video 04]** ¿Por qué en GesPro un prospecto NO se registra directamente como cliente hasta que va a comprar?
 - A) Porque los clientes no tienen teléfono
 - B) Para no llenar la cartera, los reportes y el directorio fiscal con personas que nunca compraron
 - C) Porque los prospectos no pueden tener actividades en Agenda
@@ -109,7 +109,7 @@
 - C) Indefinidamente hasta que alguien lo rechace
 - D) Los pedidos nunca apartan mercancía
 
-**16. [Video 08]** Si administración **rechaza** un pedido que había ganado una oportunidad del CRM, ¿qué hace ACEXPRO automáticamente?
+**16. [Video 08]** Si administración **rechaza** un pedido que había ganado una oportunidad del CRM, ¿qué hace GesPro automáticamente?
 - A) Libera el stock, agenda hoy al vendedor una tarea para avisar al cliente con el motivo y **vuelve a abrir la oportunidad**
 - B) Deja la mercancía apartada por 7 días más
 - C) Elimina la ficha del cliente
@@ -142,7 +142,7 @@
 - D) Aprueba descuentos automáticamente
 
 ### 11 · Comisiones (`11-crm-comisiones.mp4`)
-**21. [Video 11]** ¿Sobre qué base calcula ACEXPRO las comisiones por vender y por cobrar?
+**21. [Video 11]** ¿Sobre qué base calcula GesPro las comisiones por vender y por cobrar?
 - A) Sobre el total con IVA incluido
 - B) Siempre sobre el importe **SIN IVA**, convertido a la moneda base
 - C) Sobre el saldo pendiente sin cobrar
@@ -161,20 +161,20 @@
 - C) Se envían igual a otro cliente
 - D) Debes llamar a soporte técnico para borrarlos
 
-**24. [Video 12]** ¿Qué hace un **Formulario web** de ACEXPRO cuando alguien que ya existía en el CRM vuelve a llenarlo desde Instagram?
+**24. [Video 12]** ¿Qué hace un **Formulario web** de GesPro cuando alguien que ya existía en el CRM vuelve a llenarlo desde Instagram?
 - A) Crea un duplicado y borra el historial viejo
 - B) **No lo duplica**; lo asocia sin repetir ficha y mantiene el reparto por turno y la protección anti-robots
 - C) Bloquea la cuenta de Instagram
 - D) Lo convierte en proveedor
 
 ### 13 · Marketing (`13-crm-marketing.mp4`)
-**25. [Video 13]** ¿Por qué las campañas de **WhatsApp** en ACEXPRO funcionan como una **cola asistida** y no como un disparo masivo automático de 500 mensajes en un segundo?
+**25. [Video 13]** ¿Por qué las campañas de **WhatsApp** en GesPro funcionan como una **cola asistida** y no como un disparo masivo automático de 500 mensajes en un segundo?
 - A) Porque WhatsApp no permite envíos masivos sin su API de pago y bloquea cuentas que mandan muchos mensajes iguales seguidos; la cola prepara cada texto para enviarlo espaciado y registrar enviado/omitido/baja
-- B) Porque ACEXPRO no guarda números de teléfono
+- B) Porque GesPro no guarda números de teléfono
 - C) Porque WhatsApp solo funciona los lunes
 - D) Para cobrar por cada clic
 
-**26. [Video 13]** Un cliente hace clic en el enlace de baja al pie de una campaña de correo. ¿Qué hace ACEXPRO en las siguientes campañas?
+**26. [Video 13]** Un cliente hace clic en el enlace de baja al pie de una campaña de correo. ¿Qué hace GesPro en las siguientes campañas?
 - A) Le sigue enviando correos si el segmento lo incluye
 - B) Lo registra en la subpestaña **Bajas** y lo excluye automáticamente de futuras campañas por ese canal (sólo se reactiva si la persona lo pide, anotando el motivo)
 - C) Lo borra de Cuentas por cobrar
@@ -199,10 +199,10 @@
 
 *Lee cada situación real de oficina y explica paso a paso en qué pestañas entras y qué botones pulsas.*
 
-1. **El prospecto de feria que compra rápido:** Conociste a María Gómez (Clínica Norte) en un evento. Te dio su tarjeta y pide cotización formal de 20 cajas de guantes para esta semana. Describe la secuencia exacta en ACEXPRO desde que vuelves a la oficina hasta que la factura queda lista para cobrar *(menciona al menos 4 pestañas)*.
+1. **El prospecto de feria que compra rápido:** Conociste a María Gómez (Clínica Norte) en un evento. Te dio su tarjeta y pide cotización formal de 20 cajas de guantes para esta semana. Describe la secuencia exacta en GesPro desde que vuelves a la oficina hasta que la factura queda lista para cobrar *(menciona al menos 4 pestañas)*.
 2. **El descuento urgente del 40 %:** Un cliente grande exige 40 % de descuento para cerrar hoy. Tu empresa tiene configurado Aprobador 1 desde 25 %. El vendedor emite la cotización y reclama que el botón «Descargar PDF» está bloqueado. ¿Qué pasó y cómo se destraba correctamente?
 3. **El pedido olvidado del jueves:** El jueves a las 10:00 a. m. se aceptó una cotización y nació el pedido `PED-0042` sin pago previo. Nadie lo facturó el jueves ni el viernes. El lunes a las 9:00 a. m. Facturación intenta crear la factura y el pedido figura **VENCIDO**. ¿Qué ocurrió con la mercancía apartada y qué botón se usa para retomar la venta?
-4. **El vendedor que pide comisión sobre el total con IVA:** Al cerrar el mes, un vendedor reclama que facturó $11.600 (incluyendo 16 % de IVA) y con su 5 % esperaba $580, pero ACEXPRO le calculó $500. ¿Cómo le explicas el cálculo usando la pantalla de **Comisiones**?
+4. **El vendedor que pide comisión sobre el total con IVA:** Al cerrar el mes, un vendedor reclama que facturó $11.600 (incluyendo 16 % de IVA) y con su 5 % esperaba $580, pero GesPro le calculó $500. ¿Cómo le explicas el cálculo usando la pantalla de **Comisiones**?
 5. **La alerta de visita fuera del sitio:** Como supervisor abres **Ruta y visitas → Alertas** y ves una alerta *«Llegada fuera del sitio (280 m)»* en una farmacia dentro de un centro comercial. ¿Significa automáticamente que el vendedor mintió? ¿Qué revisas y cómo ajustas el sistema si la entrada real estaba más lejos?
 6. **Reactivar clientes dormidos sin caer en spam:** Tu gerente quiere recuperar a todos los clientes que llevan más de 90 días sin comprar ofreciéndoles un cupón del 10 % en la tienda en línea y medir cuánto se vendió realmente. Describe los pasos exactos dentro de **Marketing**.
 7. **Ajustar el pronóstico inflado:** Tu gerente nota que el *Pronóstico ponderado* del Tablero siempre sale demasiado optimista porque la etapa «Prospección» tiene 50 % de probabilidad cuando en realidad solo cierra 1 de cada 10 negocios. ¿Dónde lo corriges y qué otro ajuste revisarías?
@@ -211,18 +211,18 @@
 
 ## Parte III · 10 Preguntas de Ensayo y Aplicación Práctica (10 pts c/u)
 
-*Objetivo: Que el equipo no solo memorice clics, sino que diseñe cómo trabajará con ACEXPRO CRM desde mañana. Extensión recomendada: 120 a 250 palabras por ensayo (1–2 párrafos bien estructurados o esquema justificado).*
+*Objetivo: Que el equipo no solo memorice clics, sino que diseñe cómo trabajará con GesPro CRM desde mañana. Extensión recomendada: 120 a 250 palabras por ensayo (1–2 párrafos bien estructurados o esquema justificado).*
 
 1. **Tu rutina diaria de 15 minutos con el CRM (Tablero + Agenda + Embudo):** Diseña una rutina realista de inicio y cierre de jornada para un vendedor de tu empresa combinando *Tablero*, *Agenda* y *Embudo*. Explica qué 3 alertas revisarías primero cada mañana y qué harías con cada una.
 2. **El mapa de nuestro Embudo real (Embudo + Ajustes):** Propón entre 4 y 6 etapas concretas para el proceso comercial real de tu empresa (con su nombre, criterio objetivo de paso a la siguiente etapa y probabilidad estimada de cierre). Explica por qué el criterio objetivo evita pronósticos inflados.
 3. **Prospecto vs. Cliente y el valor de la disciplina en los datos (Prospectos + Clientes 360):** Argumenta por qué separar *Prospectos* de *Clientes* y exigir el *motivo de pérdida* o *motivo de descarte* ahorra dinero a la empresa en 6 meses. Da dos ejemplos concretos de decisiones que la gerencia podría tomar gracias a esos datos.
-4. **De la cotización al dinero en caja sin perder el control (Cotizaciones + Pedidos + Comisiones):** Explica el sentido de control interno detrás de estas tres reglas de ACEXPRO: *(a)* una cotización no se factura directo ni aparta stock; *(b)* un pedido aparta solo por 24 horas hábiles (salvo pagado) y nace como factura en borrador; *(c)* la comisión se calcula sin IVA y puede dividirse entre vender y cobrar.
+4. **De la cotización al dinero en caja sin perder el control (Cotizaciones + Pedidos + Comisiones):** Explica el sentido de control interno detrás de estas tres reglas de GesPro: *(a)* una cotización no se factura directo ni aparta stock; *(b)* un pedido aparta solo por 24 horas hábiles (salvo pagado) y nace como factura en borrador; *(c)* la comisión se calcula sin IVA y puede dividirse entre vender y cobrar.
 5. **Diseño de una Secuencia de seguimiento ganadora (Automatización):** Diseña una secuencia completa de 4 a 5 pasos (con día exacto, canal: Llamada, Correo, WhatsApp o LinkedIn, y objetivo de cada toque) para prospectos nuevos que lleguen desde un *Formulario web* de Instagram. Redacta también el texto de 1 plantilla usando variables `{{primer_nombre}}`, `{{empresa}}` y `{{vendedor}}`.
 6. **Supervisión justa en la calle (Ruta y visitas):** Una preocupación común de los vendedores de campo es sentirse «espiados» por el GPS. Redacta cómo presentarías **Ruta y visitas** (consentimiento, registro sólo en jornada, borrado automático a 90 días, optimización de rutas con *Ordenar por cercanía* y *Asistente de voz* para ahorrarles teclear) para lograr adopción genuina en vez de resistencia.
 7. **Estrategia para rescatar clientes dormidos (Clientes 360 + Marketing):** Escoge un segmento real de clientes que podrían dejar de comprarle a tu empresa. Diseña un plan paso a paso que combine *Clientes 360*, *Segmentos*, una *Campaña* (correo o cola de WhatsApp), un *cupón* y etiquetas *UTM* para medir el retorno exacto en ventas.
-8. **El vendedor que se va o cambia de zona (Carteras + Clientes 360 + Comisiones):** Imagina que uno de tus vendedores principales cambia de territorio o sale de la empresa. Explica qué ocurriría si toda su información estuviera en su WhatsApp personal versus en ACEXPRO CRM (*Clientes 360*, *Agenda/Historial*, *Carteras* y *Comisiones*), y describe tu plan de transición en 5 pasos.
-9. **Automatización con criterio humano (Ajustes + Asistente del vendedor):** ACEXPRO mantiene una filosofía clara: el *Asistente del vendedor* y los recordatorios preparan, avisan y proponen, pero nunca cambian precios ni aprueban créditos solos. Reflexiona sobre qué tareas comerciales de tu empresa SÍ deberían automatizarse hoy y en cuáles debe seguir mandando el criterio humano.
-10. **Mi compromiso de 30 días con ACEXPRO CRM (Integración total):** Identifica los **3 cuellos de botella comerciales** más dolorosos que tiene hoy tu área (p. ej. cotizaciones sin seguimiento, desconocer por qué se pierden ventas, retrasos entre pedido y factura) y redacta un plan concreto de 30 días indicando qué pestañas exactas del CRM usarás para resolver cada uno y cómo medirás el éxito en el *Tablero*.
+8. **El vendedor que se va o cambia de zona (Carteras + Clientes 360 + Comisiones):** Imagina que uno de tus vendedores principales cambia de territorio o sale de la empresa. Explica qué ocurriría si toda su información estuviera en su WhatsApp personal versus en GesPro CRM (*Clientes 360*, *Agenda/Historial*, *Carteras* y *Comisiones*), y describe tu plan de transición en 5 pasos.
+9. **Automatización con criterio humano (Ajustes + Asistente del vendedor):** GesPro mantiene una filosofía clara: el *Asistente del vendedor* y los recordatorios preparan, avisan y proponen, pero nunca cambian precios ni aprueban créditos solos. Reflexiona sobre qué tareas comerciales de tu empresa SÍ deberían automatizarse hoy y en cuáles debe seguir mandando el criterio humano.
+10. **Mi compromiso de 30 días con GesPro CRM (Integración total):** Identifica los **3 cuellos de botella comerciales** más dolorosos que tiene hoy tu área (p. ej. cotizaciones sin seguimiento, desconocer por qué se pierden ventas, retrasos entre pedido y factura) y redacta un plan concreto de 30 días indicando qué pestañas exactas del CRM usarás para resolver cada uno y cómo medirás el éxito en el *Tablero*.
 
 ---
 
@@ -230,7 +230,7 @@
 
 | Criterio | Excelente (9–10 pts) | Competente (7–8 pts) | En desarrollo (4–6 pts) | Inicial (0–3 pts) |
 |---|---|---|---|---|
-| **Precisión en ACEXPRO (4 pts)** | Nombra correctamente pestañas, botones y reglas reales del CRM sin confundir conceptos. | Usa bien las pestañas principales con 1 omisión menor. | Confunde reglas clave (ej. cotización vs pedido, o IVA en comisiones). | Respuesta genérica sin mencionar cómo funciona ACEXPRO. |
+| **Precisión en GesPro (4 pts)** | Nombra correctamente pestañas, botones y reglas reales del CRM sin confundir conceptos. | Usa bien las pestañas principales con 1 omisión menor. | Confunde reglas clave (ej. cotización vs pedido, o IVA en comisiones). | Respuesta genérica sin mencionar cómo funciona GesPro. |
 | **Aplicación práctica real (3 pts)** | Propone ejemplos, cifras, textos o pasos aplicables mañana mismo en su puesto. | Aplica a su contexto pero con ejemplos poco detallados. | Teórico o superficial; le falta aterrizaje operativo. | No conecta el sistema con la operación diaria. |
 | **Claridad y criterio comercial (3 pts)** | Argumentación estructurada, lógica de negocio sólida y visión de control interno. | Ideas claras con justificación básica. | Ideas sueltas o poco justificadas. | Incompleto o fuera de tema. |
 
@@ -271,7 +271,7 @@
 
 ### Resumen de respuestas esperadas — Parte II (Casos Integrados)
 1. **Prospecto de feria:** `Prospectos` (`+ Prospecto` + agendar llamada) → `Convertir en cliente` (crea ficha fiscal completa con vendedor asignado) → `Oportunidades` (`+ Oportunidad`) → botón `Cotizar` en la oportunidad (o pestaña `Cotizaciones`) → `Descargar PDF` → cuando acepta, `El cliente la aceptó` → nace el `Pedido` (aparta stock 24h hábiles) → `Cuentas por cobrar → Pedidos por facturar → Crear factura → Aprobar`.
-2. **Descuento 40 %:** Supera el umbral de 25 %, por lo que está en *Descuento por aprobar* y bloquea PDF y aceptación. El Aprobador 1 entra por su aviso de ACEXPRO Mensajes o en `Cotizaciones → Descuentos por aprobar`, revisa los renglones y pulsa `Aprobar` (o `No aprobar` con motivo). Al aprobarse se desbloquea la impresión.
+2. **Descuento 40 %:** Supera el umbral de 25 %, por lo que está en *Descuento por aprobar* y bloquea PDF y aceptación. El Aprobador 1 entra por su aviso de GP Mensajes o en `Cotizaciones → Descuentos por aprobar`, revisa los renglones y pulsa `Aprobar` (o `No aprobar` con motivo). Al aprobarse se desbloquea la impresión.
 3. **Pedido vencido:** Como pasaron más de 24 horas hábiles sin facturarse y sin pago previo, la mercancía apartada se liberó y el pedido pasó a `VENCIDO`. En `Pedidos` o en `Facturación de clientes → Pedidos vencidos sin facturar`, se pulsa **«Hacer de nuevo»**, lo que crea un nuevo pedido igual que vuelve a apartar el stock (si aún hay disponible).
 4. **Comisión sin IVA:** `$11.600 ÷ 1,16 = $10.000` de base imponible (y `$1.600` de IVA que es dinero del fisco). El 5 % de `$10.000` son exactamente `$500`. En `CRM → Comisiones` le muestras la columna de base sin IVA y la factura enlazada.
 5. **Alerta fuera del sitio:** Una alerta es una señal para revisar, no una prueba automática de mala fe (el GPS falla en edificios/centros comerciales o la entrada queda lejos del pin). Se revisa «Lo que contestó», la precisión GPS y el mapa; si el local es grande o el pin estaba mal puesto, en `Ubicaciones` se ajusta la coordenada o se sube el radio de ese cliente y se marca la alerta como revisada con una nota.
