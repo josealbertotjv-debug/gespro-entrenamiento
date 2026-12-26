@@ -12,7 +12,7 @@ En GesPro, todas las puertas por donde entra una venta viven en el grupo **Ciclo
 
 | Sección del menú | Para qué la usarás todos los días |
 |---|---|
-| **Vendedor (CRM)** | Prospectos, Embudo de negocios, Agenda de llamadas/visitas, Clientes 360, Cotizaciones, Pedidos, Carteras, Ruta y visitas, Comisiones, Automatización y Marketing. |
+| **Vendedor (CRM)** | Prospectos, Filtro de negocios, Agenda de llamadas/visitas, Clientes 360, Cotizaciones, Pedidos, Carteras, Ruta y visitas, Comisiones, Automatización y Marketing. |
 | **Cotizaciones** | Bandeja dedicada para emitir ofertas formales en PDF, controlar su fecha de validez y aprobar descuentos grandes. |
 | **Punto de venta (POS)** | Venta rápida en mostrador con lector de código de barras, pago multimoneda con vuelto, impresora térmica y modo **sin conexión**. |
 | **Tienda en línea** | Catálogo web público conectado a tu inventario real, cupones y pagos en línea (Stripe, PayPal, Binance Pay, Pago Móvil C2P Mercantil). |
@@ -32,7 +32,7 @@ En GesPro, todas las puertas por donde entra una venta viven en el grupo **Ciclo
    - 🌤️ **40 a 69 (Tibio):** seguimiento programado.
    - ❄️ **Menos de 40 (Frío):** nutrir o retomar.
 4. Deja agendada la primera acción en **Agenda** (te ordena primero lo **vencido**, luego **hoy** y **esta semana**).
-5. Cuando haya un negocio concreto, crea una **Oportunidad** (monto estimado y fecha de cierre). Muévela arrastrando la tarjeta en el **Embudo** (*arrastrar y soltar*).
+5. Cuando haya un negocio concreto, crea una **Oportunidad** (monto estimado y fecha de cierre). Muévela arrastrando la tarjeta en el **Filtro** (*arrastrar y soltar*).
 6. Si el cliente compra, conviértelo en **Cliente** (pasa todo su historial y contactos). Si pierdes el negocio, elige siempre el **motivo de pérdida** (precio, competencia, plazos…): el Tablero usa esto para saber qué corregir.
 
 ### 2.2 Clientes 360 y Automatización

@@ -24,14 +24,14 @@
 - C) «Recalcular pronóstico»
 - D) «Generar orden»
 
-### 02 · Embudo (`02-crm-embudo.mp4`)
-**3. [Video 02]** En el Embudo, arrastras una tarjeta de negocio y la sueltas en la caja inferior **✕ Perdida**. ¿Qué dato exige obligatoriamente GesPro antes de cerrarla?
+### 03 · Filtro (`03-crm-filtro.mp4`)
+**3. [Video 03]** En el Filtro, arrastras una tarjeta de negocio y la sueltas en la caja inferior **✕ Perdida**. ¿Qué dato exige obligatoriamente GesPro antes de cerrarla?
 - A) La factura anulada
 - B) El motivo de pérdida (y opcionalmente el competidor)
 - C) La aprobación del gerente por GP Mensajes
 - D) El código de autorización del cliente
 
-**4. [Video 02]** ¿Qué alerta visual en una tarjeta del Embudo te advierte que un negocio corre riesgo de enfriarse por falta de seguimiento programado?
+**4. [Video 03]** ¿Qué alerta visual en una tarjeta del Filtro te advierte que un negocio corre riesgo de enfriarse por falta de seguimiento programado?
 - A) «bloqueado por mora»
 - B) «sin próxima acción» (o «N d sin movimiento»)
 - C) «borrador pendiente»
@@ -100,7 +100,7 @@
 - A) Sí a ambas cosas
 - B) No: primero el cliente la acepta (nace un **Pedido en firme**) y si ya venció no se puede aceptar — debe emitirse una nueva con precios de hoy
 - C) Sólo si el monto es menor a $100
-- D) Sí, desde la pestaña Embudo
+- D) Sí, desde la pestaña Filtro
 
 ### 08 · Pedidos (`08-crm-pedidos.mp4`)
 **15. [Video 08]** Un vendedor levanta un pedido el **viernes a las 5:00 p. m.** (sin pago registrado todavía). ¿Hasta cuándo queda apartada su mercancía?
@@ -181,7 +181,7 @@
 - D) Bloquea sus pedidos en la tienda
 
 ### 14 · Ajustes (`14-crm-ajustes.mp4`)
-**27. [Video 14]** ¿Dónde se configuran las probabilidades de cada etapa del embudo (que alimentan el pronóstico ponderado) y los días para marcar negocios estancados o clientes dormidos?
+**27. [Video 14]** ¿Dónde se configuran las probabilidades de cada etapa del filtro (que alimentan el pronóstico ponderado) y los días para marcar negocios estancados o clientes dormidos?
 - A) En la ficha de cada artículo
 - B) En **Vendedor (CRM) → Ajustes** (acceso exclusivo de administración)
 - C) En el Portal de clientes
@@ -213,8 +213,8 @@
 
 *Objetivo: Que el equipo no solo memorice clics, sino que diseñe cómo trabajará con GesPro CRM desde mañana. Extensión recomendada: 120 a 250 palabras por ensayo (1–2 párrafos bien estructurados o esquema justificado).*
 
-1. **Tu rutina diaria de 15 minutos con el CRM (Tablero + Agenda + Embudo):** Diseña una rutina realista de inicio y cierre de jornada para un vendedor de tu empresa combinando *Tablero*, *Agenda* y *Embudo*. Explica qué 3 alertas revisarías primero cada mañana y qué harías con cada una.
-2. **El mapa de nuestro Embudo real (Embudo + Ajustes):** Propón entre 4 y 6 etapas concretas para el proceso comercial real de tu empresa (con su nombre, criterio objetivo de paso a la siguiente etapa y probabilidad estimada de cierre). Explica por qué el criterio objetivo evita pronósticos inflados.
+1. **Tu rutina diaria de 15 minutos con el CRM (Tablero + Agenda + Filtro):** Diseña una rutina realista de inicio y cierre de jornada para un vendedor de tu empresa combinando *Tablero*, *Agenda* y *Filtro*. Explica qué 3 alertas revisarías primero cada mañana y qué harías con cada una.
+2. **El mapa de nuestro Filtro real (Filtro + Ajustes):** Propón entre 4 y 6 etapas concretas para el proceso comercial real de tu empresa (con su nombre, criterio objetivo de paso a la siguiente etapa y probabilidad estimada de cierre). Explica por qué el criterio objetivo evita pronósticos inflados.
 3. **Prospecto vs. Cliente y el valor de la disciplina en los datos (Prospectos + Clientes 360):** Argumenta por qué separar *Prospectos* de *Clientes* y exigir el *motivo de pérdida* o *motivo de descarte* ahorra dinero a la empresa en 6 meses. Da dos ejemplos concretos de decisiones que la gerencia podría tomar gracias a esos datos.
 4. **De la cotización al dinero en caja sin perder el control (Cotizaciones + Pedidos + Comisiones):** Explica el sentido de control interno detrás de estas tres reglas de GesPro: *(a)* una cotización no se factura directo ni aparta stock; *(b)* un pedido aparta solo por 24 horas hábiles (salvo pagado) y nace como factura en borrador; *(c)* la comisión se calcula sin IVA y puede dividirse entre vender y cobrar.
 5. **Diseño de una Secuencia de seguimiento ganadora (Automatización):** Diseña una secuencia completa de 4 a 5 pasos (con día exacto, canal: Llamada, Correo, WhatsApp o LinkedIn, y objetivo de cada toque) para prospectos nuevos que lleguen desde un *Formulario web* de Instagram. Redacta también el texto de 1 plantilla usando variables `{{primer_nombre}}`, `{{empresa}}` y `{{vendedor}}`.
@@ -243,7 +243,7 @@
 | **1** | **B** | Pronóstico ponderado = Monto × Probabilidad de etapa (`$10.000 × 50 % = $5.000`). | `01` |
 | **2** | **B** | El botón **«✦ Preguntar a la IA»** arriba a la derecha responde sobre los datos filtrados del Tablero. | `01` |
 | **3** | **B** | Perder exige motivo obligatorio (y permite anotar competidor) para alimentar el cuadro *Por qué se pierden*. | `02` |
-| **4** | **B** | Las tarjetas del Embudo muestran `sin próxima acción`, `cierre vencido` y `N d sin movimiento`. | `02` |
+| **4** | **B** | Las tarjetas del Filtro muestran `sin próxima acción`, `cierre vencido` y `N d sin movimiento`. | `03` |
 | **5** | **B** | Cotizar desde la oportunidad enlaza ambos documentos: avanza a Propuesta y se gana sola al aceptar el cliente. | `03` |
 | **6** | **B** | En Oportunidades filtras por Perdidas/Todas, abres la ficha y usas **«Reabrir»** conservando toda la historia. | `03` |
 | **7** | **B** | Mantener prospectos aparte evita contaminar reportes de cartera y fichas fiscales con gente que nunca compró. | `04` |
@@ -276,4 +276,4 @@
 4. **Comisión sin IVA:** `$11.600 ÷ 1,16 = $10.000` de base imponible (y `$1.600` de IVA que es dinero del fisco). El 5 % de `$10.000` son exactamente `$500`. En `CRM → Comisiones` le muestras la columna de base sin IVA y la factura enlazada.
 5. **Alerta fuera del sitio:** Una alerta es una señal para revisar, no una prueba automática de mala fe (el GPS falla en edificios/centros comerciales o la entrada queda lejos del pin). Se revisa «Lo que contestó», la precisión GPS y el mapa; si el local es grande o el pin estaba mal puesto, en `Ubicaciones` se ajusta la coordenada o se sube el radio de ese cliente y se marca la alerta como revisada con una nota.
 6. **Reactivar dormidos:** `Tienda en línea → Cupones` (crear cupón 10 %) → `CRM → Marketing → Segmentos` (regla: `sin_comprar_dias > 90`, pulsar *Ver quiénes entran*) → `Campañas → + Campaña` (Correo o cola WhatsApp, asociar cupón y etiqueta `utm_campaign`, enviar prueba y lanzar) → medir en `Marketing → Resumen` (aperturas, clics, pedidos, cupones usados y ventas atribuidas).
-7. **Pronóstico inflado:** Entrar como administrador a `Vendedor (CRM) → Ajustes → Etapas del embudo`, pulsar «Prospección» y cambiar su probabilidad de 50 % a 10 %. De paso revisar en *Alertas* los días de negocio estancado (`CRM_DIAS_ESTANCADA`) para que no se acumulen oportunidades muertas inflando el embudo.
+7. **Pronóstico inflado:** Entrar como administrador a `Vendedor (CRM) → Ajustes → Etapas del filtro`, pulsar «Prospección» y cambiar su probabilidad de 50 % a 10 %. De paso revisar en *Alertas* los días de negocio estancado (`CRM_DIAS_ESTANCADA`) para que no se acumulen oportunidades muertas inflando el filtro.

@@ -212,10 +212,10 @@ const QUESTIONS = [
   { v: '01 · Tablero', q: '¿Qué botón del Tablero te permite hacer preguntas en lenguaje natural sobre las cifras mostradas en pantalla?',
     opts: ['«Exportar CSV»', '«✦ Preguntar a la IA»', '«Recalcular pronóstico»', '«Generar orden»'], ok: 1,
     exp: 'El botón «✦ Preguntar a la IA» arriba a la derecha responde directamente sobre las cifras del período filtrado.' },
-  { v: '02 · Embudo', q: 'Al arrastrar una tarjeta del Embudo y soltarla en ✕ Perdida, ¿qué dato exige obligatoriamente GesPro?',
+  { v: '02 · Filtro', q: 'Al arrastrar una tarjeta del Filtro y soltarla en ✕ Perdida, ¿qué dato exige obligatoriamente GesPro?',
     opts: ['Una factura anulada', 'El motivo de pérdida (y opcionalmente el competidor)', 'Aprobación del gerente por GP Mensajes', 'Una nota de crédito'], ok: 1,
     exp: 'El motivo es obligatorio porque alimenta el cuadro «Por qué se pierden» del Tablero.' },
-  { v: '02 · Embudo', q: '¿Qué etiqueta en una tarjeta del Embudo advierte que el negocio corre riesgo de enfriarse por falta de seguimiento?',
+  { v: '02 · Filtro', q: '¿Qué etiqueta en una tarjeta del Filtro advierte que el negocio corre riesgo de enfriarse por falta de seguimiento?',
     opts: ['«bloqueado por mora»', '«sin próxima acción» (o «N d sin movimiento»)', '«borrador pendiente»', '«sin comprobante»'], ok: 1,
     exp: 'Las tarjetas marcan «sin próxima acción», «cierre vencido» y «N d sin movimiento» para actuar antes de perder la venta.' },
   { v: '03 · Oportunidades', q: 'Abres una oportunidad de un cliente y pulsas «Cotizar». ¿Qué ocurre al emitir la oferta y luego al aceptarla el cliente?',
@@ -246,7 +246,7 @@ const QUESTIONS = [
     opts: ['Se puede imprimir y aceptar normalmente', 'Queda en «Descuento por aprobar» y no se puede imprimir ni aceptar', 'Se borra sola a los 5 minutos', 'Se aprueba sola a medianoche'], ok: 1,
     exp: 'Mientras espera aprobación (aviso por GP Mensajes), el sistema bloquea imprimir el PDF y aceptar la cotización.' },
   { v: '07 · Cotizaciones', q: '¿Se puede facturar directo una cotización o aceptar una cotización que ya venció?',
-    opts: ['Sí a ambas', 'No: primero se acepta (nace Pedido) y una cotización vencida no se puede aceptar', 'Sólo en montos pequeños', 'Sí desde el Embudo'], ok: 1,
+    opts: ['Sí a ambas', 'No: primero se acepta (nace Pedido) y una cotización vencida no se puede aceptar', 'Sólo en montos pequeños', 'Sí desde el Filtro'], ok: 1,
     exp: 'La cotización nunca se transforma: al aceptarla nace un Pedido en firme; si venció, debe emitirse una nueva a precios de hoy.' },
   { v: '08 · Pedidos', q: 'Un pedido sin pago se crea el viernes a las 5:00 p. m. ¿Hasta cuándo queda apartada su mercancía?',
     opts: ['Sábado 5:00 p. m.', 'Lunes 5:00 p. m. (24 horas hábiles; sábado y domingo no cuentan)', 'Para siempre', 'Los pedidos no apartan stock'], ok: 1,
@@ -284,7 +284,7 @@ const QUESTIONS = [
   { v: '13 · Marketing', q: 'Cuando un cliente pulsa el enlace de baja en un correo de campaña, ¿qué sucede después?',
     opts: ['Sigue recibiendo si cumple el segmento', 'Queda en Marketing → Bajas y es excluido automáticamente de futuras campañas por ese canal', 'Se desactiva en Cuentas por cobrar', 'Se bloquea en la tienda'], ok: 1,
     exp: 'Las bajas se respetan automáticamente (y cumplen los requisitos anti-spam de Gmail y Outlook).' },
-  { v: '14 · Ajustes', q: '¿Dónde se ajustan las probabilidades de las etapas del embudo y los días para marcar negocios estancados o clientes dormidos?',
+  { v: '14 · Ajustes', q: '¿Dónde se ajustan las probabilidades de las etapas del filtro y los días para marcar negocios estancados o clientes dormidos?',
     opts: ['En Inventario → Artículos', 'En Vendedor (CRM) → Ajustes (solo administración)', 'En el Portal de clientes', 'En Bancos'], ok: 1,
     exp: 'Ajustes centraliza etapas/probabilidades, umbrales CRM_DIAS_ESTANCADA y CRM_DIAS_DORMIDO, y el Asistente del vendedor.' },
   { v: '14 · Ajustes', q: 'Antes de activar los recordatorios automáticos a clientes en Ajustes, ¿cómo verificas a quién se le escribiría sin riesgo?',
@@ -311,9 +311,9 @@ const CASES = [
 
 const ESSAYS = [
   { id: 'e1', tag: 'Videos 01, 02 y 05', title: 'Ensayo 1 · Tu rutina diaria de 15 minutos con el CRM',
-    prompt: 'Diseña una rutina realista de inicio y cierre de jornada para un vendedor combinando Tablero, Agenda y Embudo. Explica qué 3 alertas revisarías primero cada mañana y qué acción exacta tomarías con cada una.',
-    hint: 'Incluye: 5 min en Tablero (Estancadas, Cierre vencido, Cotizaciones sin respuesta), orden de prioridades en Agenda (Vencidas → Hoy → Esta semana), uso de «✓ Hecha» + «Siguiente paso» y limpieza de tarjetas sin próxima acción en Embudo.' },
-  { id: 'e2', tag: 'Videos 02 y 14', title: 'Ensayo 2 · El mapa de nuestro Embudo real',
+    prompt: 'Diseña una rutina realista de inicio y cierre de jornada para un vendedor combinando Tablero, Agenda y Filtro. Explica qué 3 alertas revisarías primero cada mañana y qué acción exacta tomarías con cada una.',
+    hint: 'Incluye: 5 min en Tablero (Estancadas, Cierre vencido, Cotizaciones sin respuesta), orden de prioridades en Agenda (Vencidas → Hoy → Esta semana), uso de «✓ Hecha» + «Siguiente paso» y limpieza de tarjetas sin próxima acción en Filtro.' },
+  { id: 'e2', tag: 'Videos 02 y 14', title: 'Ensayo 2 · El mapa de nuestro Filtro real',
     prompt: 'Propón entre 4 y 6 etapas concretas para el proceso comercial de tu empresa (nombre, criterio objetivo para avanzar y probabilidad de cierre %). Explica por qué el criterio objetivo evita pronósticos inflados.',
     hint: 'Ej. Prospección (10 %) → Calificación (25 %) → Propuesta/Cotización (50 %) → Negociación (75 %) + fijas Ganada/Perdida. Explica cómo esas probabilidades calculan el Pronóstico ponderado en Ajustes.' },
   { id: 'e3', tag: 'Videos 01, 04 y 06', title: 'Ensayo 3 · Disciplina de datos: Prospectos vs. Clientes y motivos de pérdida',
@@ -339,7 +339,7 @@ const ESSAYS = [
     hint: 'Menciona el Resumen matutino por GP Mensajes, recordatorios de cotización por vencer y cobranza preventiva (con vista previa «Lo que se les enviaría hoy» y tope semanal) frente a negociación de precios, descuentos y crédito.' },
   { id: 'e10', tag: 'Integración (Videos 01–14)', title: 'Ensayo 10 · Tu plan de acción de 30 días con GesPro CRM',
     prompt: 'Identifica los 3 cuellos de botella comerciales más costosos que tiene hoy tu área y redacta un plan concreto de 30 días indicando qué pestañas exactas del CRM usarás para resolver cada uno y con qué indicador del Tablero medirás el éxito.',
-    hint: 'Sé específico: semana 1 orden de datos/carteras, semana 2 disciplina de embudo/agenda/cotizaciones, semana 3–4 automatización/marketing y revisión de tasa de cierre, ciclo de venta y clientes dormidos en el Tablero.' },
+    hint: 'Sé específico: semana 1 orden de datos/carteras, semana 2 disciplina de filtro/agenda/cotizaciones, semana 3–4 automatización/marketing y revisión de tasa de cierre, ciclo de venta y clientes dormidos en el Tablero.' },
 ];
 
 let state = { meta: {}, answers: {}, texts: {}, graded: false };
